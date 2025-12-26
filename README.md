@@ -1,6 +1,6 @@
 # How Artificial Intelligence Can Improve Education in Ethiopia
 
-**Author:** Amanuel Wondimu 
+**Author:** Amanuel Wondimu
 **Date:** August 2025  
 
 ---
@@ -19,8 +19,13 @@ This research paper explores how Artificial Intelligence (AI) can address key ch
 
 ---
 
-
-
 ---
-
 ## Repository Structure
+- `AI_Education_Ethiopia.pdf` – Final compiled research paper  
+- `source/` – LaTeX source files used to generate the paper  
+
+## Usage
+This work is intended for academic, research, and non-commercial purposes.
+
+## License
+© 2025 Amanuel Wondimu
