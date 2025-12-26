@@ -1,6 +1,6 @@
 # How Artificial Intelligence Can Improve Education in Ethiopia
 
-**Author:** Amanuel Wand  
+**Author:** Amanuel Wondimu 
 **Date:** August 2025  
 
 ---
@@ -20,7 +20,7 @@ This research paper explores how Artificial Intelligence (AI) can address key ch
 ---
 
 ## Download the Paper
-📄 [Download the full PDF](AI_Education_Ethiopia.pdf)  
+📄 [Download the full PDF](ai education in ethiopia.pdf)  
 
 > Clicking the link will download the complete research paper in PDF format.
 
